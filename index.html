@@ -525,12 +525,13 @@
   .tl-what{font-family:'Fraunces',serif;font-size:17px;color:var(--film-cream);line-height:1.55}
   /* ===== HỘP MỪNG CƯỚI ===== */
   .gift-scene{background:var(--film-bg);padding:16vh 24px;text-align:center;border-top:1px solid rgba(62,75,69,.08)}
+  .gift-scene h2{margin-bottom:36px}
   .gift-box{display:inline-flex;flex-direction:column;align-items:center;gap:14px;background:none;border:0;cursor:pointer;color:var(--film-warm)}
   .gift-ico{width:112px;height:112px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:radial-gradient(circle,#fff 0%,#f1e8da 70%);box-shadow:0 10px 30px rgba(130,104,62,.22);animation:giftPulse 2.6s ease-in-out infinite}
   .gift-ico svg{width:50px;height:50px;fill:none;stroke:var(--film-warm);stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round}
   @keyframes giftPulse{0%,100%{transform:scale(1)}50%{transform:scale(1.06)}}
   .gift-tap{font-family:'Archivo',sans-serif;font-size:10px;letter-spacing:.24em;text-transform:uppercase;background:#fbf8f2;border:1px solid rgba(130,104,62,.3);border-radius:99px;padding:8px 16px}
-  .gift-desc{font-family:'Fraunces',serif;font-style:italic;font-size:15px;color:var(--film-cream);opacity:.75;max-width:420px;margin:0 auto 34px;line-height:1.6}
+  .gift-desc{display:none;font-family:'Fraunces',serif;font-style:italic;font-size:15px;color:var(--film-cream);opacity:.75;max-width:420px;margin:0 auto 34px;line-height:1.6}
   .gift-cards{display:none;gap:22px;justify-content:center;flex-wrap:wrap;margin-top:8px}
   .gift-scene.open .gift-cards{display:flex;animation:giftIn .7s ease both}
   .gift-scene.open .gift-box{display:none}
@@ -939,7 +940,7 @@
   .g-seal img{width:100%;display:block}
   @keyframes sealIn{from{opacity:0;transform:translate(-50%,-50%) scale(1.6)}to{opacity:1;transform:translate(-50%,-50%) scale(1)}}
   @keyframes sealPulse{0%,100%{transform:translate(-50%,-50%) scale(1)}50%{transform:translate(-50%,-50%) scale(1.05)}}
-  .op-to{position:absolute;left:0;right:0;top:15%;margin:0;text-align:center;z-index:3;font-family:'Dancing Script',cursive;font-size:clamp(20px,6vw,30px);color:#46564e;transition:opacity .5s ease;padding:0 8%}
+  .op-to{position:absolute;left:0;right:0;top:15%;margin:0;text-align:center;z-index:3;font-family:'Dancing Script',cursive;font-size:clamp(20px,6vw,30px);color:#6b4630;transition:opacity .5s ease;padding:0 8%}
   .op-to b{font-weight:600}
   .gate .ld-play{position:absolute;left:50%;top:calc(46% + min(19vw,98px));transform:translateX(-50%);margin:0;z-index:3;white-space:nowrap;background:rgba(250,247,240,.82);color:#46564e;border:1px solid rgba(70,86,78,.35);border-radius:99px;padding:9px 18px;font-size:10px;letter-spacing:.2em;animation:none;box-shadow:0 4px 14px rgba(40,50,45,.18);transition:opacity .4s ease}
   @media (min-aspect-ratio:3/4){.gate .ld-play{top:calc(46% + 13svh)}}
@@ -1167,7 +1168,6 @@
 <section class="gift-scene" id="gift" data-scene="14" data-name="GIFT">
   <div class="head" data-en="— Wedding Gift —">— Mừng cưới —</div>
   <h2 data-en="Wedding Gift Box">Hộp mừng cưới</h2>
-  <p class="gift-desc" data-en="Your presence is the greatest gift. If you would like to send your wishes from afar, you can use the codes below.">Sự hiện diện của bạn là món quà lớn nhất. Nếu không thể đến chung vui, bạn có thể gửi lời chúc qua mã bên dưới.</p>
   <button class="gift-box" id="giftOpen" type="button">
     <span class="gift-ico"><svg viewBox="0 0 24 24"><rect x="3" y="9" width="18" height="12" rx="1"/><path d="M2 9h20v-3H2zM12 6v15"/><path d="M12 6c-1.5-3-5-3.5-5-1.2S10 6 12 6zM12 6c1.5-3 5-3.5 5-1.2S14 6 12 6z"/></svg></span>
     <span class="gift-tap" data-en="Tap to open">Chạm để mở</span>
