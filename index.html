@@ -163,6 +163,7 @@
 
   .hero-scene{align-items:flex-end;padding-bottom:calc(8vh + 70px);background:linear-gradient(180deg,#dfe7ef 0%,#ece6ee 45%,#f6ebe3 100%)}
   .hero-scene .scene-img{filter: saturate(.9) brightness(1.03); transform:none}
+  @media (min-aspect-ratio:1/1){.hero-scene .scene-img{background-position:center 25%}}
   .hero-scene::after{display:none}
   .hero-title{text-align:center; color: var(--film-cream); position:relative; z-index:2; padding:22px 18px; background:rgba(246,242,235,.72); backdrop-filter:blur(3px); -webkit-backdrop-filter:blur(3px); border-radius:4px}
   .hero-loc{
@@ -1297,7 +1298,7 @@
 
   /* ===== ẢNH GỐC: tối ưu WebP cho thiệp ===== */
   var PHOTOS = {
-    hero:'images/hero.webp',
+    hero:'images/hero-giua.webp',
     s1:'images/s1.webp',
     s2:'images/s2.webp',
     s3:'images/s3.webp',
